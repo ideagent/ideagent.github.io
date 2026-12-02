@@ -34,7 +34,7 @@ jobs:
           docker scout cves ${{ secrets.DOCKERHUB_USERNAME }}/gateway:latest \
             --only-severity critical,high,medium \
             --only-fixed \
-            --format json \
+            --format sarif \
             --output assets/scout_report.json
 
       - name: Commit updated report to GitHub Pages
