@@ -22,20 +22,6 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: generate-sitemap
-        uses: cicirello/generate-sitemap@v1.10.4
-        with:
-          base-url-path: https://ideagent.eu/
-          exclude-paths: >-
-            /.github
-            /.idea
-            /googlef77404b084f15ab9.html
-            /plugin.html
-            /gateway_plugin_setup.html
-            /security.html
-          date-only: true
-          include-pdf: false
-          drop-html-extension: true
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload Pages artifact
