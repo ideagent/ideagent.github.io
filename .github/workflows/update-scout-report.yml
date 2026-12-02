@@ -31,7 +31,7 @@ jobs:
       - name: Generate scout_report.json
         run: |
           mkdir -p assets
-          docker scout cves ${{ secrets.DOCKERHUB_USERNAME }}/gateway:latest \
+          docker scout cves ideagent/gateway:latest \
             --only-severity critical,high,medium \
             --only-fixed \
             --format sarif \
