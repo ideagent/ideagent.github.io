@@ -1,0 +1,7 @@
+[
+  { "slug": "gateway", "name": "Gateway", "ref": "ideagent/gateway:latest" },
+  { "slug": "mcp-server", "name": "MCP Server", "ref": "ideagent/mcp-server:latest" },
+  { "slug": "rag-server", "name": "RAG Server (CPU)", "ref": "ideagent/rag-server:latest" },
+  { "slug": "rag-server-nvidia", "name": "RAG Server (NVIDIA)", "ref": "ideagent/rag-server:latest-nvidia" },
+  { "slug": "rag-server-amd", "name": "RAG Server (AMD)", "ref": "ideagent/rag-server:latest-amd" }
+]
