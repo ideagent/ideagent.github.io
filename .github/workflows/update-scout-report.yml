@@ -24,9 +24,9 @@ jobs:
           password: ${{ secrets.DOCKERHUB_TOKEN }}
 
       - name: Set up Docker Scout CLI
-        uses: docker/scout-action@v1
-        with:
-          version: latest
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/docker/scout-cli/main/install.sh -o "$RUNNER_TEMP/install-scout.sh"
+          sh "$RUNNER_TEMP/install-scout.sh"
 
       - name: Generate scout_report.json
         run: |
