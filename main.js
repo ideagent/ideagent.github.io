@@ -208,11 +208,15 @@
             { title: 'IDEAgent Home', url: 'https://ideagent.eu/', description: 'Product overview, privacy features, and download' },
             { title: 'Pricing & Plans', url: 'https://ideagent.eu/pricing', description: 'Plugin pricing, 30-day free trial, volume discounts, and complimentary licenses' },
             { title: 'Architecture', url: 'https://ideagent.eu/architecture', description: 'System design, plugin-gateway architecture, and security layers' },
+            { title: 'Setup Guide', url: 'https://ideagent.eu/setup', description: 'Marketplace install, onboarding, Docker deployment, and plugin configuration' },
             { title: 'Gateway', url: 'https://ideagent.eu/gateway', description: 'Multi-agent gateway setup, remote hosts, and ACP daemon' },
-            { title: 'Gateway Plugin Setup', url: 'https://ideagent.eu/gateway_plugin_setup', description: 'Step-by-step IDE pairing and token authentication' },
             { title: 'MCP Tools Reference', url: 'https://ideagent.eu/mcp', description: 'Catalog of built-in Model Context Protocol tools' },
-            { title: 'JetBrains Plugin Settings', url: 'https://ideagent.eu/plugin', description: 'API keys, models, RAG watcher, and speech tools' },
             { title: 'Server Configuration', url: 'https://ideagent.eu/server_config', description: 'Gateway config files, environment variables, and sandbox limits' },
+            { title: 'IDE Integration', url: 'https://ideagent.eu/ide-integration', description: 'How the agent uses the PyCharm symbol index, inspections, refactorings, and test runner' },
+            { title: 'Agent Cross-Project Coordination (ACP)', url: 'https://ideagent.eu/acp', description: 'Coordinating agents across dependent projects' },
+            { title: 'Egress Secret Redaction', url: 'https://ideagent.eu/redaction', description: 'Optional gateway filter that redacts secrets before they reach the model' },
+            { title: 'Security & Network Transparency', url: 'https://ideagent.eu/security', description: 'Captured outbound connections and public Docker Scout reports' },
+            { title: 'About', url: 'https://ideagent.eu/about', description: 'The story behind IDEAgent' },
             { title: 'LLM Specification', url: 'https://ideagent.eu/llms.txt', description: 'Structured machine-readable site overview' }
           ], null, 2);
         }
