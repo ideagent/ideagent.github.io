@@ -214,7 +214,7 @@
         execute: function () {
           return JSON.stringify([
             { title: 'IDEAgent Home', url: 'https://ideagent.eu/', description: 'Product overview, privacy features, and download' },
-            { title: 'Pricing & Plans', url: 'https://ideagent.eu/pricing', description: 'Plugin pricing, 30-day free trial, volume discounts, and complimentary licenses' },
+            { title: 'Pricing & Plans', url: 'https://ideagent.eu/pricing', description: 'Plugin pricing, 7-day free trial, and complimentary licenses' },
             { title: 'Architecture', url: 'https://ideagent.eu/architecture', description: 'System design, plugin-gateway architecture, and security layers' },
             { title: 'Setup Guide', url: 'https://ideagent.eu/setup', description: 'Marketplace install, onboarding, Docker deployment, and plugin configuration' },
             { title: 'Gateway', url: 'https://ideagent.eu/gateway', description: 'Multi-agent gateway setup, remote hosts, and ACP daemon' },

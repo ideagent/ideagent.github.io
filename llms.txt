@@ -16,7 +16,7 @@ IDEAgent operates directly inside JetBrains IDEs (IntelliJ IDEA, PyCharm, WebSto
 ## Documentation
 
 - [IDEAgent Home](https://ideagent.eu/): Product overview, key features, screenshot showcase (Chat, Composer, Diff), and installation links.
-- [Pricing & Plans](https://ideagent.eu/pricing): Production Release 26.3.0 pricing ($14/mo individual, $20/mo organization with 5% discount on 10+ copies), 30-day free trial on JetBrains Marketplace, and complimentary licenses.
+- [Pricing & Plans](https://ideagent.eu/pricing): Production Release 26.3.0 pricing (reduced by 50%: $7/mo individual, $10/mo organization), 7-day free trial on JetBrains Marketplace from January 1, 2027, and free licenses for open source, students and teachers, and the Developer Recognition Program.
 - [Architecture Overview](https://ideagent.eu/architecture): Detailed system architecture diagram and explanation of the JetBrains Plugin, Gateway, Context Engine, and Agent execution loop.
 - [Setup Guide](https://ideagent.eu/setup): Complete step-by-step setup guide: JetBrains Marketplace installation, onboarding registration, Docker container orchestration, PyCharm plugin configuration, and new release features.
 - [Gateway Setup & Configuration](https://ideagent.eu/gateway): Setup guide for the multi-agent gateway, secure networking, and ACP daemon communication.
