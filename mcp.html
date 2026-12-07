@@ -35,21 +35,21 @@
   <!-- Nav -->
   <header class="nav">
     <div class="container nav-inner">
-      <a href="index.html" class="logo"><img src="assets/ideagent_logo.webp?v=20261206" alt="IDEAgent Logo" class="logo-mark" width="24" height="24" decoding="async" />IDE<span class="logo-accent">Agent</span></a>
+      <a href="/" class="logo"><img src="assets/ideagent_logo.webp?v=20261206" alt="IDEAgent Logo" class="logo-mark" width="24" height="24" decoding="async" />IDE<span class="logo-accent">Agent</span></a>
             <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation">
         <span class="nav-toggle-bar"></span>
         <span class="nav-toggle-bar"></span>
         <span class="nav-toggle-bar"></span>
       </button>
       <nav id="main-nav" class="nav-links" aria-label="Main Navigation">
-        <a href="index.html">Overview</a>
-        <a href="pricing.html" class="nav-highlight">Pricing</a>
-        <a href="architecture.html">Architecture</a>
-        <a href="setup.html">Setup Guide</a>
-        <a href="gateway.html">Gateway</a>
-        <a href="server_config.html">Server Config</a>
-        <a href="about.html">About</a>
-        <a href="security.html">Security</a>
+        <a href="/">Overview</a>
+        <a href="/pricing" class="nav-highlight">Pricing</a>
+        <a href="/architecture">Architecture</a>
+        <a href="/setup">Setup Guide</a>
+        <a href="/gateway">Gateway</a>
+        <a href="/server_config">Server Config</a>
+        <a href="/about">About</a>
+        <a href="/security">Security</a>
         <a href="https://github.com/ideagent" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
       </nav>
     </div>
@@ -58,7 +58,7 @@
   <!-- Doc hero -->
   <section class="doc-hero">
     <div class="container">
-      <a href="index.html" class="back-link">← Back to overview</a>
+      <a href="/" class="back-link">← Back to overview</a>
       <div class="badge">Component 03 · Project Context</div>
       <h1>Project Context — the web GUI</h1>
       <p class="doc-lede">
@@ -99,7 +99,7 @@
         </div>
         <p class="marketplace-embed-note">
           <a href="https://www.youtube.com/watch?v=Xo-UacEu38w" target="_blank" rel="noopener">Watch on YouTube: How the Context for Agents is created ↗</a>
-          · <a href="videos/context.html">Video page</a>
+          · <a href="/videos/context">Video page</a>
         </p>
       </div>
 
@@ -154,7 +154,7 @@
           When one project is part of other projects — a library used by a backend, for example — you can
           correlate them. Correlations give the agents a <strong>map of the other places worth looking</strong>,
           so an agent working in one project knows which related projects may hold the rest of the answer,
-          and which peers to coordinate with over <a href="gateway.html">ACP</a>.
+          and which peers to coordinate with over <a href="/gateway">ACP</a>.
         </p>
         <figure class="setup-shot">
           <img width="259" height="191" src="assets/ui_projects_correlations.webp" alt="Project correlations linking a project to the projects it belongs to" loading="lazy" decoding="async" />
@@ -267,7 +267,7 @@
         <h2>MCP Tools</h2>
         <p>
           Enable or disable each tool the MCP server exposes. Only enabled tools are shown to the agent when
-          it first invokes the server through the <a href="gateway.html">Gateway</a> — so you decide exactly
+          it first invokes the server through the <a href="/gateway">Gateway</a> — so you decide exactly
           which actions an agent can see and use.
         </p>
         <figure class="setup-shot">
@@ -378,12 +378,12 @@
           <pre><code>sudo docker pull qdrant/qdrant:v1.20.2</code></pre>
           <p>
             Qdrant telemetry is disabled. All three 0.6.3 variants report 0 vulnerabilities in Docker Scout, see
-            <a href="security.html#announcement">Security</a>.
+            <a href="/security#announcement">Security</a>.
           </p>
         </div>
         <p>
           For complete instructions on connecting the RAG server to your IDE, follow the
-          <a href="setup.html">Setup Guide</a>.
+          <a href="/setup">Setup Guide</a>.
         </p>
       </div>
 
@@ -397,9 +397,9 @@
           example, our container installed in your environment), so the full codebase is never transmitted to an
           external model provider — only the retrieved slices are sent, and only if you configure a hosted
           model. Paired with a local Ollama provider on the
-          <a href="gateway.html">Gateway</a>, no code or context leaves infrastructure you control at all.
+          <a href="/gateway">Gateway</a>, no code or context leaves infrastructure you control at all.
         </p>
-        <p style="margin-top:20px; font-size:0.95rem; color:var(--text-muted)">Explore the overall system layout in the <a href="architecture.html">full architecture documentation →</a></p>
+        <p style="margin-top:20px; font-size:0.95rem; color:var(--text-muted)">Explore the overall system layout in the <a href="/architecture">full architecture documentation →</a></p>
       </div>
 
     </div>
@@ -408,18 +408,18 @@
   <!-- Footer -->
   <footer class="footer">
     <div class="container footer-inner">
-      <a href="index.html" class="logo">IDE<span class="logo-accent">Agent</span></a>
+      <a href="/" class="logo">IDE<span class="logo-accent">Agent</span></a>
       <p class="footer-note">Each package carries its own license. Please refer to individual package documentation for details.</p>
       <div class="footer-links">
-        <a href="index.html">Overview</a>
-        <a href="pricing.html">Pricing</a>
-        <a href="architecture.html">Architecture</a>
-        <a href="setup.html">Setup Guide</a>
-        <a href="gateway.html">Gateway</a>
-        <a href="mcp.html">MCP &amp; RAG</a>
-        <a href="server_config.html">Server Config</a>
-        <a href="about.html">About</a>
-        <a href="security.html">Security</a>
+        <a href="/">Overview</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/architecture">Architecture</a>
+        <a href="/setup">Setup Guide</a>
+        <a href="/gateway">Gateway</a>
+        <a href="/mcp">MCP &amp; RAG</a>
+        <a href="/server_config">Server Config</a>
+        <a href="/about">About</a>
+        <a href="/security">Security</a>
         <a href="llms.txt">llms.txt</a>
       </div>
     </div>

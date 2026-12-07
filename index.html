@@ -132,22 +132,22 @@
   <!-- Nav -->
   <header class="nav">
     <div class="container nav-inner">
-      <a href="index.html" class="logo"><img src="assets/ideagent_logo.webp?v=20261206" alt="IDEAgent Logo" class="logo-mark" width="24" height="24" decoding="async" />IDE<span class="logo-accent">Agent</span></a>
+      <a href="/" class="logo"><img src="assets/ideagent_logo.webp?v=20261206" alt="IDEAgent Logo" class="logo-mark" width="24" height="24" decoding="async" />IDE<span class="logo-accent">Agent</span></a>
             <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation">
         <span class="nav-toggle-bar"></span>
         <span class="nav-toggle-bar"></span>
         <span class="nav-toggle-bar"></span>
       </button>
       <nav id="main-nav" class="nav-links" aria-label="Main Navigation">
-        <a href="pricing.html" class="nav-highlight">Pricing</a>
-        <a href="architecture.html">Architecture</a>
-        <a href="setup.html">Setup Guide</a>
-        <a href="gateway.html">Gateway</a>
-        <a href="mcp.html">MCP &amp; RAG</a>
-        <a href="server_config.html">Server Config</a>
-        <a href="about.html">About</a>
-        <a href="ide-integration.html">IDE Integration</a>
-        <a href="security.html">Security</a>
+        <a href="/pricing" class="nav-highlight">Pricing</a>
+        <a href="/architecture">Architecture</a>
+        <a href="/setup">Setup Guide</a>
+        <a href="/gateway">Gateway</a>
+        <a href="/mcp">MCP &amp; RAG</a>
+        <a href="/server_config">Server Config</a>
+        <a href="/about">About</a>
+        <a href="/ide-integration">IDE Integration</a>
+        <a href="/security">Security</a>
         <a href="https://github.com/ideagent" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
       </nav>
     </div>
@@ -166,11 +166,11 @@
       <h1>Your code, your models,<br /><span class="gradient-text">your infrastructure</span><br />— with a real AI agent.</h1>
       <p class="hero-sub">
         IDEAgent is a PyCharm coding agent you host yourself. Retrieval and context assembly run
-        <strong>on your own machine</strong> (see <a href="architecture.html">how it stays local</a>), and you choose the model — fully local with
-        <a href="server_config.html">Ollama</a>, or your own OpenAI, Anthropic or Google keys. The
+        <strong>on your own machine</strong> (see <a href="/architecture">how it stays local</a>), and you choose the model — fully local with
+        <a href="/server_config">Ollama</a>, or your own OpenAI, Anthropic or Google keys. The
         whole stack — plugin, gateway, context engine and RAG — sends
         <strong>no product-usage telemetry</strong> back to us. When you want
-        it, optional <a href="redaction.html">gateway redaction</a> can filter detected secrets out of
+        it, optional <a href="/redaction">gateway redaction</a> can filter detected secrets out of
         tool and terminal output (unlike cloud-only assistants). Built for developers and teams working on confidential code,
         including regulated fields like banking and medical software.
       </p>
@@ -192,18 +192,18 @@
            an accepted multi-file diff in Edits, or redacted-secret tokens in a terminal transcript.
            Needs a real capture from the owner; add the <img> above and a matching dot when ready. -->
       <p class="hero-differentiators">
-        Self-hosted, with <a href="redaction.html">optional secret redaction before tool output reaches a model</a>
-        and <a href="gateway.html#acp">agents that hand work to each other across your projects (ACP)</a>.
+        Self-hosted, with <a href="/redaction">optional secret redaction before tool output reaches a model</a>
+        and <a href="/gateway#acp">agents that hand work to each other across your projects (ACP)</a>.
       </p>
       <p class="hero-differentiators">
         New: RAG Server 0.6.3 now uses Qdrant. Its CPU, NVIDIA and AMD images all report
-        <a href="security.html#supply-chain">0 known vulnerabilities in Docker Scout</a>.
+        <a href="/security#supply-chain">0 known vulnerabilities in Docker Scout</a>.
       </p>
       <div class="hero-cta">
         <div id="marketplace-install" class="marketplace-install">
           <a href="https://plugins.jetbrains.com/plugin/34241-ide-agent" target="_blank" rel="noopener" class="btn btn-ghost">Install from JetBrains Marketplace ↗</a>
         </div>
-        <a href="pricing.html" class="btn btn-primary">View Pricing (30-Day Free Trial) →</a>
+        <a href="/pricing" class="btn btn-primary">View Pricing (30-Day Free Trial) →</a>
       </div>
       <p class="hero-marketplace-note">Now in full production (Release 26.3.0) on the <a href="https://plugins.jetbrains.com/plugin/34241-ide-agent/pricing?noRedirect=true" target="_blank" rel="noopener" style="color: var(--accent-2); font-weight: 600;">JetBrains Marketplace</a> — 30-day free trial, no credit card required. Sold by a verified vendor.</p>
       <div class="hero-notice">
@@ -221,31 +221,31 @@
       <p class="section-sub">Everything you need for a secure, context-aware AI coding assistant on your own infrastructure.</p>
       
       <div class="docs-grid">
-        <a href="redaction.html" class="doc-card">
+        <a href="/redaction" class="doc-card">
           <div class="doc-card-icon">🛡️</div>
           <h3>Egress Secret Redaction</h3>
           <p>Filter API keys, IPs, and emails out of tool and terminal output before they ever reach a cloud LLM.</p>
         </a>
 
-        <a href="acp.html" class="doc-card">
+        <a href="/acp" class="doc-card">
           <div class="doc-card-icon">🤖</div>
           <h3>Agent Coordination (ACP)</h3>
           <p>Agents that hand work to each other across your different projects, coordinating complex multi-repository changes.</p>
         </a>
 
-        <a href="mcp.html" class="doc-card">
+        <a href="/mcp" class="doc-card">
           <div class="doc-card-icon">🔌</div>
           <h3>MCP Interface</h3>
           <p>Model Context Protocol integration providing the agent with file-system, terminal, and symbol-aware codebase retrieval.</p>
         </a>
 
-        <a href="setup.html" class="doc-card">
+        <a href="/setup" class="doc-card">
           <div class="doc-card-icon">🧩</div>
           <h3>PyCharm Plugin</h3>
           <p>Native JetBrains IDE integration with Chat, Threads, Tasks, and Edits directly in your PyCharm workspace.</p>
         </a>
 
-        <a href="ide-integration.html" class="doc-card">
+        <a href="/ide-integration" class="doc-card">
           <div class="doc-card-icon">⌨️</div>
           <h3>IDE Integration</h3>
           <p>Execute tests, fix linter errors, and safely rename symbols using native PyCharm IDE commands driven by the agent. See the full tool list.</p>
@@ -292,15 +292,15 @@
       <span class="logo">IDE<span class="logo-accent">Agent</span></span>
       <p class="footer-note">Each package carries its own license. Please refer to individual package documentation for details.</p>
       <div class="footer-links">
-        <a href="pricing.html">Pricing</a>
-        <a href="architecture.html">Architecture</a>
-        <a href="setup.html">Setup Guide</a>
-        <a href="gateway.html">Gateway</a>
-        <a href="mcp.html">MCP &amp; RAG</a>
-        <a href="server_config.html">Server Config</a>
-        <a href="about.html">About</a>
-        <a href="ide-integration.html">IDE Integration</a>
-        <a href="security.html">Security</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/architecture">Architecture</a>
+        <a href="/setup">Setup Guide</a>
+        <a href="/gateway">Gateway</a>
+        <a href="/mcp">MCP &amp; RAG</a>
+        <a href="/server_config">Server Config</a>
+        <a href="/about">About</a>
+        <a href="/ide-integration">IDE Integration</a>
+        <a href="/security">Security</a>
       </div>
       <div class="footer-links">
         <a href="https://github.com/ideagent" target="_blank" rel="noopener">GitHub</a>

@@ -14,38 +14,46 @@
     //       'mark'    (Option B: show current page marked with '*' and aria-current)
     mode: 'exclude',
     items: [
-      { id: 'index', label: 'Overview', href: 'index.html', aliases: ['', '/', 'index.html', 'index.htm'] },
-      { id: 'pricing', label: 'Pricing', href: 'pricing.html', highlight: true },
-      { id: 'architecture', label: 'Architecture', href: 'architecture.html' },
-      { id: 'setup', label: 'Setup Guide', href: 'setup.html', aliases: ['setup.html', 'plugin.html', 'gateway_plugin_setup.html'] },
-      { id: 'gateway', label: 'Gateway', href: 'gateway.html' },
-      { id: 'mcp', label: 'MCP & RAG', href: 'mcp.html' },
-      { id: 'server_config', label: 'Server Config', href: 'server_config.html' },
-      { id: 'about', label: 'About', href: 'about.html' },
-      { id: 'security', label: 'Security', href: 'security.html' },
+      { id: 'index', label: 'Overview', href: '/' },
+      { id: 'pricing', label: 'Pricing', href: '/pricing', highlight: true },
+      { id: 'architecture', label: 'Architecture', href: '/architecture' },
+      { id: 'setup', label: 'Setup Guide', href: '/setup', aliases: ['plugin', 'gateway_plugin_setup'] },
+      { id: 'gateway', label: 'Gateway', href: '/gateway' },
+      { id: 'mcp', label: 'MCP & RAG', href: '/mcp' },
+      { id: 'server_config', label: 'Server Config', href: '/server_config' },
+      { id: 'about', label: 'About', href: '/about' },
+      { id: 'security', label: 'Security', href: '/security' },
       { id: 'github', label: 'GitHub ↗', href: 'https://github.com/ideagent', external: true, isButton: true }
     ]
   };
 
   /**
    * Site root URL, derived from this script's own location.
-   * main.js lives in the site root, so nav hrefs resolve against it and
-   * work from pages in any sub-folder (e.g. /videos/) and over file://.
+   * main.js lives in the site root, so the current page path is taken
+   * relative to it, also from pages in a sub-folder (e.g. /videos/).
+   * Nav hrefs are root-relative canonical URLs (e.g. '/setup').
    */
   var SITE_ROOT = new URL('./', document.currentScript.src);
 
   /**
-   * Detect current page path relative to the site root (lowercased),
-   * e.g. 'setup.html' or 'videos/setup.html'.
+   * Normalize a page path to its canonical key: lowercase, no leading or
+   * trailing slash, no .html/.htm extension, and 'index' as ''.
+   * '/setup', 'setup.html' and 'setup' all become 'setup'.
+   */
+  function normalizePagePath(path) {
+    var key = path.toLowerCase().replace(/^\/+|\/+$/g, '').replace(/\.html?$/, '');
+    return key === 'index' ? '' : key;
+  }
+
+  /**
+   * Detect the current page key relative to the site root,
+   * e.g. 'setup' or 'videos/setup' ('' for the overview).
    */
   function getCurrentPagePath() {
     var rootPath = SITE_ROOT.pathname.toLowerCase();
     var path = window.location.pathname.toLowerCase();
     var relPath = path.indexOf(rootPath) === 0 ? path.slice(rootPath.length) : path;
-    if (!relPath || relPath === 'index.htm') {
-      return 'index.html';
-    }
-    return relPath;
+    return normalizePagePath(relPath);
   }
 
   /**
@@ -64,7 +72,7 @@
 
       var isCurrent = false;
       if (!item.external) {
-        var itemFile = (item.href || '').split('#')[0].toLowerCase();
+        var itemFile = normalizePagePath((item.href || '').split('#')[0]);
         if (item.aliases && item.aliases.indexOf(currentPath) !== -1) {
           isCurrent = true;
         } else if (itemFile === currentPath) {
