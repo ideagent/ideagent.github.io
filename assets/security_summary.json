@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:59:51Z",
+  "generated_at": "2026-12-07T10:57:55Z",
   "images": [
     {
       "slug": "gateway",
@@ -50,13 +50,344 @@
       "counts": {
         "critical": 0,
         "high": 0,
-        "medium": 0,
-        "low": 0,
+        "medium": 5,
+        "low": 25,
         "unspecified": 0
       },
-      "fixable": 0,
+      "fixable": 30,
       "report": "assets/scout/rag-server.sarif.json",
-      "cves": []
+      "cves": [
+        {
+          "id": "CVE-2026-144334",
+          "severity": "medium",
+          "score": 4.7,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144334?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144335",
+          "severity": "medium",
+          "score": 4.7,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144335?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144340",
+          "severity": "medium",
+          "score": 4.7,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144340?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144349",
+          "severity": "medium",
+          "score": 4.4,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": ">=4.2.1,<=4.2.12",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144349?s=github&n=filelock&t=pypi&vr=%3E%3D4.2.1%2C%3C%3D4.2.12"
+        },
+        {
+          "id": "CVE-2026-144395",
+          "severity": "medium",
+          "score": 4.4,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144395?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144350",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": ">=4.2.1,<=4.2.12",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144350?s=github&n=filelock&t=pypi&vr=%3E%3D4.2.1%2C%3C%3D4.2.12"
+        },
+        {
+          "id": "CVE-2026-144351",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": ">=4.2.1,<=4.2.12",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144351?s=github&n=filelock&t=pypi&vr=%3E%3D4.2.1%2C%3C%3D4.2.12"
+        },
+        {
+          "id": "CVE-2026-144352",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144352?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144381",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144381?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144382",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144382?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144383",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144383?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144385",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144385?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144391",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144391?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144333",
+          "severity": "low",
+          "score": 3.3,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144333?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144336",
+          "severity": "low",
+          "score": 3.3,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144336?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144338",
+          "severity": "low",
+          "score": 3.3,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144338?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144353",
+          "severity": "low",
+          "score": 3.3,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144353?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144387",
+          "severity": "low",
+          "score": 3.3,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144387?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144392",
+          "severity": "low",
+          "score": 3.3,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144392?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144404",
+          "severity": "low",
+          "score": 3.3,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144404?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144339",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144339?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144342",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144342?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144384",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144384?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144386",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144386?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144388",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144388?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144389",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144389?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144393",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144393?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144403",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144403?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144405",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": ">=3.13.2,<=4.2.11",
+          "fixed": "4.2.12",
+          "url": "https://scout.docker.com/v/CVE-2026-144405?s=github&n=filelock&t=pypi&vr=%3E%3D3.13.2%2C%3C%3D4.2.11"
+        },
+        {
+          "id": "CVE-2026-144394",
+          "severity": "low",
+          "score": 2.2,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144394?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        }
+      ]
     },
     {
       "slug": "rag-server-nvidia",
@@ -69,13 +400,344 @@
       "counts": {
         "critical": 0,
         "high": 0,
-        "medium": 0,
-        "low": 0,
+        "medium": 5,
+        "low": 25,
         "unspecified": 0
       },
-      "fixable": 0,
+      "fixable": 30,
       "report": "assets/scout/rag-server-nvidia.sarif.json",
-      "cves": []
+      "cves": [
+        {
+          "id": "CVE-2026-144334",
+          "severity": "medium",
+          "score": 4.7,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144334?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144335",
+          "severity": "medium",
+          "score": 4.7,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144335?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144340",
+          "severity": "medium",
+          "score": 4.7,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144340?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144349",
+          "severity": "medium",
+          "score": 4.4,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": ">=4.2.1,<=4.2.12",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144349?s=github&n=filelock&t=pypi&vr=%3E%3D4.2.1%2C%3C%3D4.2.12"
+        },
+        {
+          "id": "CVE-2026-144395",
+          "severity": "medium",
+          "score": 4.4,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144395?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144350",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": ">=4.2.1,<=4.2.12",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144350?s=github&n=filelock&t=pypi&vr=%3E%3D4.2.1%2C%3C%3D4.2.12"
+        },
+        {
+          "id": "CVE-2026-144351",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": ">=4.2.1,<=4.2.12",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144351?s=github&n=filelock&t=pypi&vr=%3E%3D4.2.1%2C%3C%3D4.2.12"
+        },
+        {
+          "id": "CVE-2026-144352",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144352?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144381",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144381?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144382",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144382?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144383",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144383?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144385",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144385?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144391",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144391?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144333",
+          "severity": "low",
+          "score": 3.3,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144333?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144336",
+          "severity": "low",
+          "score": 3.3,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144336?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144338",
+          "severity": "low",
+          "score": 3.3,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144338?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144353",
+          "severity": "low",
+          "score": 3.3,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144353?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144387",
+          "severity": "low",
+          "score": 3.3,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144387?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144392",
+          "severity": "low",
+          "score": 3.3,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144392?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144404",
+          "severity": "low",
+          "score": 3.3,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144404?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144339",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144339?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144342",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144342?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144384",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144384?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144386",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144386?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144388",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144388?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144389",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144389?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144393",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144393?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144403",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144403?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144405",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": ">=3.13.2,<=4.2.11",
+          "fixed": "4.2.12",
+          "url": "https://scout.docker.com/v/CVE-2026-144405?s=github&n=filelock&t=pypi&vr=%3E%3D3.13.2%2C%3C%3D4.2.11"
+        },
+        {
+          "id": "CVE-2026-144394",
+          "severity": "low",
+          "score": 2.2,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144394?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        }
+      ]
     },
     {
       "slug": "rag-server-amd",
@@ -88,13 +750,344 @@
       "counts": {
         "critical": 0,
         "high": 0,
-        "medium": 0,
-        "low": 0,
+        "medium": 5,
+        "low": 25,
         "unspecified": 0
       },
-      "fixable": 0,
+      "fixable": 30,
       "report": "assets/scout/rag-server-amd.sarif.json",
-      "cves": []
+      "cves": [
+        {
+          "id": "CVE-2026-144334",
+          "severity": "medium",
+          "score": 4.7,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144334?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144335",
+          "severity": "medium",
+          "score": 4.7,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144335?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144340",
+          "severity": "medium",
+          "score": 4.7,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144340?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144349",
+          "severity": "medium",
+          "score": 4.4,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": ">=4.2.1,<=4.2.12",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144349?s=github&n=filelock&t=pypi&vr=%3E%3D4.2.1%2C%3C%3D4.2.12"
+        },
+        {
+          "id": "CVE-2026-144395",
+          "severity": "medium",
+          "score": 4.4,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144395?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144350",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": ">=4.2.1,<=4.2.12",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144350?s=github&n=filelock&t=pypi&vr=%3E%3D4.2.1%2C%3C%3D4.2.12"
+        },
+        {
+          "id": "CVE-2026-144351",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": ">=4.2.1,<=4.2.12",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144351?s=github&n=filelock&t=pypi&vr=%3E%3D4.2.1%2C%3C%3D4.2.12"
+        },
+        {
+          "id": "CVE-2026-144352",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144352?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144381",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144381?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144382",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144382?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144383",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144383?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144385",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144385?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144391",
+          "severity": "low",
+          "score": 3.6,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144391?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144333",
+          "severity": "low",
+          "score": 3.3,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144333?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144336",
+          "severity": "low",
+          "score": 3.3,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144336?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144338",
+          "severity": "low",
+          "score": 3.3,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144338?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144353",
+          "severity": "low",
+          "score": 3.3,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144353?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144387",
+          "severity": "low",
+          "score": 3.3,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144387?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144392",
+          "severity": "low",
+          "score": 3.3,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144392?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144404",
+          "severity": "low",
+          "score": 3.3,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144404?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144339",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144339?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144342",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144342?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144384",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144384?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144386",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144386?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144388",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144388?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144389",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144389?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144393",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144393?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144403",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144403?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-144405",
+          "severity": "low",
+          "score": 2.5,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": ">=3.13.2,<=4.2.11",
+          "fixed": "4.2.12",
+          "url": "https://scout.docker.com/v/CVE-2026-144405?s=github&n=filelock&t=pypi&vr=%3E%3D3.13.2%2C%3C%3D4.2.11"
+        },
+        {
+          "id": "CVE-2026-144394",
+          "severity": "low",
+          "score": 2.2,
+          "packages": [
+            "filelock@4.2.4"
+          ],
+          "affected": "<4.3.0",
+          "fixed": "4.3.0",
+          "url": "https://scout.docker.com/v/CVE-2026-144394?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        }
+      ]
     }
   ]
 }
