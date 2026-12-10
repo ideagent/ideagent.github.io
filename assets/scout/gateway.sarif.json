@@ -8,11 +8,73 @@
           "fullName": "Docker Scout",
           "informationUri": "https://docker.com/products/docker-scout",
           "name": "docker scout",
-          "rules": [],
+          "rules": [
+            {
+              "id": "CVE-2026-119586",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-119586"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-119586?s=chainguard&n=sqlite&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C3.55.0-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                 |\n|Package         pkg:apk/wolfi/sqlite@3.54.1-r1?os_name=wolfi&os_version=rolling  |\n|Affected range  <3.55.0-r0                                                       |\n|Fixed version   3.55.0-r0                                                        |\n"
+              },
+              "properties": {
+                "affected_version": "<3.55.0-r0",
+                "cvssV3_severity": "HIGH",
+                "fixed_version": "3.55.0-r0",
+                "purls": [
+                  "pkg:apk/wolfi/sqlite@3.54.1-r1?os_name=wolfi&os_version=rolling"
+                ],
+                "security-severity": "8.5",
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            }
+          ],
           "version": "1.30.0"
         }
       },
-      "results": []
+      "results": [
+        {
+          "properties": {
+            "original_source_id": "CGA-7jv2-r8pv-f4vc",
+            "source": "chainguard"
+          },
+          "ruleId": "CVE-2026-119586",
+          "ruleIndex": 0,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-119586                                                  \nSeverity         :HIGH                                                             \nPackage          :pkg:apk/wolfi/sqlite@3.54.1-r1?os_name=wolfi&os_version=rolling  \nAffected range   :<3.55.0-r0                                                       \nFixed version    :3.55.0-r0                                                        \nEPSS Score       :0.015770                                                         \nEPSS Percentile  :0.765600                                                         \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libsqlite3.so.3.54.1"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/var/lib/db/sbom/sqlite-libs-3.54.1-r1.spdx.json"
+                }
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }

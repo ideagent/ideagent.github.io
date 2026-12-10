@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:57:55Z",
+  "generated_at": "2026-12-10T16:22:07Z",
   "images": [
     {
       "slug": "gateway",
@@ -11,14 +11,26 @@
       "packages": 246,
       "counts": {
         "critical": 0,
-        "high": 0,
+        "high": 1,
         "medium": 0,
         "low": 0,
         "unspecified": 0
       },
-      "fixable": 0,
+      "fixable": 1,
       "report": "assets/scout/gateway.sarif.json",
-      "cves": []
+      "cves": [
+        {
+          "id": "CVE-2026-119586",
+          "severity": "high",
+          "score": 8.5,
+          "packages": [
+            "sqlite@3.54.1-r1"
+          ],
+          "affected": "<3.55.0-r0",
+          "fixed": "3.55.0-r0",
+          "url": "https://scout.docker.com/v/CVE-2026-119586?s=chainguard&n=sqlite&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C3.55.0-r0"
+        }
+      ]
     },
     {
       "slug": "mcp-server",
@@ -30,14 +42,26 @@
       "packages": 342,
       "counts": {
         "critical": 0,
-        "high": 0,
+        "high": 1,
         "medium": 0,
         "low": 0,
         "unspecified": 0
       },
-      "fixable": 0,
+      "fixable": 1,
       "report": "assets/scout/mcp-server.sarif.json",
-      "cves": []
+      "cves": [
+        {
+          "id": "CVE-2026-119586",
+          "severity": "high",
+          "score": 8.5,
+          "packages": [
+            "sqlite@3.54.1-r1"
+          ],
+          "affected": "<3.55.0-r0",
+          "fixed": "3.55.0-r0",
+          "url": "https://scout.docker.com/v/CVE-2026-119586?s=chainguard&n=sqlite&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C3.55.0-r0"
+        }
+      ]
     },
     {
       "slug": "rag-server",
@@ -49,14 +73,25 @@
       "packages": 243,
       "counts": {
         "critical": 0,
-        "high": 0,
+        "high": 1,
         "medium": 5,
         "low": 25,
         "unspecified": 0
       },
-      "fixable": 30,
+      "fixable": 31,
       "report": "assets/scout/rag-server.sarif.json",
       "cves": [
+        {
+          "id": "CVE-2026-119586",
+          "severity": "high",
+          "score": 8.5,
+          "packages": [
+            "sqlite@3.54.1-r1"
+          ],
+          "affected": "<3.55.0-r0",
+          "fixed": "3.55.0-r0",
+          "url": "https://scout.docker.com/v/CVE-2026-119586?s=chainguard&n=sqlite&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C3.55.0-r0"
+        },
         {
           "id": "CVE-2026-144334",
           "severity": "medium",
@@ -399,14 +434,25 @@
       "packages": 262,
       "counts": {
         "critical": 0,
-        "high": 0,
+        "high": 1,
         "medium": 5,
         "low": 25,
         "unspecified": 0
       },
-      "fixable": 30,
+      "fixable": 31,
       "report": "assets/scout/rag-server-nvidia.sarif.json",
       "cves": [
+        {
+          "id": "CVE-2026-119586",
+          "severity": "high",
+          "score": 8.5,
+          "packages": [
+            "sqlite@3.54.1-r1"
+          ],
+          "affected": "<3.55.0-r0",
+          "fixed": "3.55.0-r0",
+          "url": "https://scout.docker.com/v/CVE-2026-119586?s=chainguard&n=sqlite&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C3.55.0-r0"
+        },
         {
           "id": "CVE-2026-144334",
           "severity": "medium",
@@ -749,14 +795,25 @@
       "packages": 244,
       "counts": {
         "critical": 0,
-        "high": 0,
+        "high": 1,
         "medium": 5,
         "low": 25,
         "unspecified": 0
       },
-      "fixable": 30,
+      "fixable": 31,
       "report": "assets/scout/rag-server-amd.sarif.json",
       "cves": [
+        {
+          "id": "CVE-2026-119586",
+          "severity": "high",
+          "score": 8.5,
+          "packages": [
+            "sqlite@3.54.1-r1"
+          ],
+          "affected": "<3.55.0-r0",
+          "fixed": "3.55.0-r0",
+          "url": "https://scout.docker.com/v/CVE-2026-119586?s=chainguard&n=sqlite&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C3.55.0-r0"
+        },
         {
           "id": "CVE-2026-144334",
           "severity": "medium",
