@@ -10,6 +10,78 @@
           "name": "docker scout",
           "rules": [
             {
+              "id": "CVE-2026-111182",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-111182"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-111182?s=pypa&n=orjson&t=pypi&vr=%3E%3D2.0.10%2C%3C%3D3.13.0",
+              "help": {
+                "text": "`orjson.loads()` caches JSON object keys by a 64-bit hash. When two\nkeys have the same hash, the decoder reuses the cached key without\ncomparing the strings.\n\nAn attacker can supply a colliding key to make the decoder assign a\nvalue to the wrong field in the same document or in a later request\nhandled by the same process. This can hide or overwrite a field used\nfor authorization and bypass access controls, even if the application\nverifies a signature over the original JSON bytes.\n\n",
+                "markdown": "> `orjson.loads()` caches JSON object keys by a 64-bit hash. When two\nkeys have the same hash, the decoder reuses the cached key without\ncomparing the strings.\n\nAn attacker can supply a colliding key to make the decoder assign a\nvalue to the wrong field in the same document or in a later request\nhandled by the same process. This can hide or overwrite a field used\nfor authorization and bypass access controls, even if the application\nverifies a signature over the original JSON bytes.\n\n\n|                                        |\n|Package         pkg:pypi/orjson@3.13.0  |\n|Affected range  >=2.0.10,<=3.13.0       |\n|Fixed version   not fixed               |\n"
+              },
+              "properties": {
+                "affected_version": ">=2.0.10,<=3.13.0",
+                "cvssV3_severity": "UNSPECIFIED",
+                "fixed_version": "not fixed",
+                "purls": [
+                  "pkg:pypi/orjson@3.13.0"
+                ],
+                "security-severity": "3.1",
+                "tags": [
+                  "UNSPECIFIED"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-111189",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-111189"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-111189?s=pypa&n=orjson&t=pypi&vr=%3E%3D3.5.0%2C%3C%3D3.13.0",
+              "help": {
+                "text": "`orjson.loads()` reads the buffer address and length of a C-contiguous\n`memoryview` without checking whether the view has been released.\nIf an application passes a released view after its backing storage has\nbeen freed, the decoder reads from freed memory. This can crash the\nprocess or expose data from another request if the allocator has reused\nthe memory for that request.\n\n",
+                "markdown": "> `orjson.loads()` reads the buffer address and length of a C-contiguous\n`memoryview` without checking whether the view has been released.\nIf an application passes a released view after its backing storage has\nbeen freed, the decoder reads from freed memory. This can crash the\nprocess or expose data from another request if the allocator has reused\nthe memory for that request.\n\n\n|                                        |\n|Package         pkg:pypi/orjson@3.13.0  |\n|Affected range  >=3.5.0,<=3.13.0        |\n|Fixed version   not fixed               |\n"
+              },
+              "properties": {
+                "affected_version": ">=3.5.0,<=3.13.0",
+                "cvssV3_severity": "UNSPECIFIED",
+                "fixed_version": "not fixed",
+                "purls": [
+                  "pkg:pypi/orjson@3.13.0"
+                ],
+                "security-severity": "3.1",
+                "tags": [
+                  "UNSPECIFIED"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-120506",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-120506"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-120506?s=pypa&n=orjson&t=pypi&vr=%3E%3D3.10.6%2C%3C%3D3.13.0",
+              "help": {
+                "text": "When `orjson.dumps()` serializes nested arrays in its default compact\nformat, the array contents can exhaust the space reserved for the closing\nbrackets. In release builds, the serializer can then write `]` past the\nend of the output buffer and corrupt the heap.\n\nVersions 3.10.6 through 3.13.0 are affected on all platforms. In the\n3.8.x series, only the following PyPI wheels are affected.\n\n- macOS and glibc-based Linux (manylinux), 3.8.4 through 3.8.9\n- musl-based Linux (musllinux), 3.8.4 through 3.8.6\n- Windows, 3.8.4 and 3.8.6\n\n",
+                "markdown": "> When `orjson.dumps()` serializes nested arrays in its default compact\nformat, the array contents can exhaust the space reserved for the closing\nbrackets. In release builds, the serializer can then write `]` past the\nend of the output buffer and corrupt the heap.\n\nVersions 3.10.6 through 3.13.0 are affected on all platforms. In the\n3.8.x series, only the following PyPI wheels are affected.\n\n- macOS and glibc-based Linux (manylinux), 3.8.4 through 3.8.9\n- musl-based Linux (musllinux), 3.8.4 through 3.8.6\n- Windows, 3.8.4 and 3.8.6\n\n\n|                                        |\n|Package         pkg:pypi/orjson@3.13.0  |\n|Affected range  >=3.10.6,<=3.13.0       |\n|Fixed version   not fixed               |\n"
+              },
+              "properties": {
+                "affected_version": ">=3.10.6,<=3.13.0",
+                "cvssV3_severity": "UNSPECIFIED",
+                "fixed_version": "not fixed",
+                "purls": [
+                  "pkg:pypi/orjson@3.13.0"
+                ],
+                "security-severity": "3.1",
+                "tags": [
+                  "UNSPECIFIED"
+                ]
+              }
+            },
+            {
               "id": "CVE-2026-119586",
               "name": "OsPackageVulnerability",
               "shortDescription": {
@@ -40,15 +112,102 @@
       "results": [
         {
           "properties": {
+            "original_source_id": "PYSEC-2026-4403",
+            "source": "pypa"
+          },
+          "ruleId": "CVE-2026-111182",
+          "ruleIndex": 0,
+          "kind": "fail",
+          "level": "none",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-111182         \nSeverity         :UNSPECIFIED             \nPackage          :pkg:pypi/orjson@3.13.0  \nAffected range   :>=2.0.10,<=3.13.0       \nFixed version    :not fixed               \nEPSS Score       :0.006550                \nEPSS Percentile  :0.530730                \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/opt/venv/lib/python3.13/site-packages/orjson-3.13.0.dist-info/METADATA"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/opt/venv/lib/python3.13/site-packages/orjson-3.13.0.dist-info/RECORD"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
+            "original_source_id": "PYSEC-2026-4405",
+            "source": "pypa"
+          },
+          "ruleId": "CVE-2026-111189",
+          "ruleIndex": 1,
+          "kind": "fail",
+          "level": "none",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-111189         \nSeverity         :UNSPECIFIED             \nPackage          :pkg:pypi/orjson@3.13.0  \nAffected range   :>=3.5.0,<=3.13.0        \nFixed version    :not fixed               \nEPSS Score       :0.004670                \nEPSS Percentile  :0.421470                \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/opt/venv/lib/python3.13/site-packages/orjson-3.13.0.dist-info/METADATA"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/opt/venv/lib/python3.13/site-packages/orjson-3.13.0.dist-info/RECORD"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
+            "original_source_id": "PYSEC-2026-4406",
+            "source": "pypa"
+          },
+          "ruleId": "CVE-2026-120506",
+          "ruleIndex": 2,
+          "kind": "fail",
+          "level": "none",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-120506         \nSeverity         :UNSPECIFIED             \nPackage          :pkg:pypi/orjson@3.13.0  \nAffected range   :>=3.10.6,<=3.13.0       \nFixed version    :not fixed               \nEPSS Score       :0.005310                \nEPSS Percentile  :0.465040                \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/opt/venv/lib/python3.13/site-packages/orjson-3.13.0.dist-info/METADATA"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/opt/venv/lib/python3.13/site-packages/orjson-3.13.0.dist-info/RECORD"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
             "original_source_id": "CGA-7jv2-r8pv-f4vc",
             "source": "chainguard"
           },
           "ruleId": "CVE-2026-119586",
-          "ruleIndex": 0,
+          "ruleIndex": 3,
           "kind": "fail",
           "level": "error",
           "message": {
-            "text": "Vulnerability    :CVE-2026-119586                                                  \nSeverity         :HIGH                                                             \nPackage          :pkg:apk/wolfi/sqlite@3.54.1-r1?os_name=wolfi&os_version=rolling  \nAffected range   :<3.55.0-r0                                                       \nFixed version    :3.55.0-r0                                                        \nEPSS Score       :0.015770                                                         \nEPSS Percentile  :0.765600                                                         \n"
+            "text": "Vulnerability    :CVE-2026-119586                                                  \nSeverity         :HIGH                                                             \nPackage          :pkg:apk/wolfi/sqlite@3.54.1-r1?os_name=wolfi&os_version=rolling  \nAffected range   :<3.55.0-r0                                                       \nFixed version    :3.55.0-r0                                                        \nEPSS Score       :0.015770                                                         \nEPSS Percentile  :0.767290                                                         \n"
           },
           "locations": [
             {

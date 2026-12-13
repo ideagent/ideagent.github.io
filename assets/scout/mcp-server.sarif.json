@@ -48,7 +48,7 @@
           "kind": "fail",
           "level": "error",
           "message": {
-            "text": "Vulnerability    :CVE-2026-119586                                                  \nSeverity         :HIGH                                                             \nPackage          :pkg:apk/wolfi/sqlite@3.54.1-r1?os_name=wolfi&os_version=rolling  \nAffected range   :<3.55.0-r0                                                       \nFixed version    :3.55.0-r0                                                        \nEPSS Score       :0.015770                                                         \nEPSS Percentile  :0.765600                                                         \n"
+            "text": "Vulnerability    :CVE-2026-119586                                                  \nSeverity         :HIGH                                                             \nPackage          :pkg:apk/wolfi/sqlite@3.54.1-r1?os_name=wolfi&os_version=rolling  \nAffected range   :<3.55.0-r0                                                       \nFixed version    :3.55.0-r0                                                        \nEPSS Score       :0.015770                                                         \nEPSS Percentile  :0.767290                                                         \n"
           },
           "locations": [
             {

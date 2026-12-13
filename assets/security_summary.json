@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:22:07Z",
+  "generated_at": "2026-12-13T15:23:50Z",
   "images": [
     {
       "slug": "gateway",
@@ -14,9 +14,9 @@
         "high": 1,
         "medium": 0,
         "low": 0,
-        "unspecified": 0
+        "unspecified": 3
       },
-      "fixable": 1,
+      "fixable": 4,
       "report": "assets/scout/gateway.sarif.json",
       "cves": [
         {
@@ -29,6 +29,39 @@
           "affected": "<3.55.0-r0",
           "fixed": "3.55.0-r0",
           "url": "https://scout.docker.com/v/CVE-2026-119586?s=chainguard&n=sqlite&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C3.55.0-r0"
+        },
+        {
+          "id": "CVE-2026-111182",
+          "severity": "unspecified",
+          "score": 3.1,
+          "packages": [
+            "orjson@3.13.0"
+          ],
+          "affected": ">=2.0.10,<=3.13.0",
+          "fixed": "not fixed",
+          "url": "https://scout.docker.com/v/CVE-2026-111182?s=pypa&n=orjson&t=pypi&vr=%3E%3D2.0.10%2C%3C%3D3.13.0"
+        },
+        {
+          "id": "CVE-2026-111189",
+          "severity": "unspecified",
+          "score": 3.1,
+          "packages": [
+            "orjson@3.13.0"
+          ],
+          "affected": ">=3.5.0,<=3.13.0",
+          "fixed": "not fixed",
+          "url": "https://scout.docker.com/v/CVE-2026-111189?s=pypa&n=orjson&t=pypi&vr=%3E%3D3.5.0%2C%3C%3D3.13.0"
+        },
+        {
+          "id": "CVE-2026-120506",
+          "severity": "unspecified",
+          "score": 3.1,
+          "packages": [
+            "orjson@3.13.0"
+          ],
+          "affected": ">=3.10.6,<=3.13.0",
+          "fixed": "not fixed",
+          "url": "https://scout.docker.com/v/CVE-2026-120506?s=pypa&n=orjson&t=pypi&vr=%3E%3D3.10.6%2C%3C%3D3.13.0"
         }
       ]
     },
