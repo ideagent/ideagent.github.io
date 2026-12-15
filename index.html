@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="ahrefs-site-verification" content="63a932b64201815e2681642dbac5db91f5168cb21f61145fd9e94840d91aa3ff">
+  <meta name="ahrefs-site-verification" content="63a932b64201815e2681642dbac5db91f5168cb21f61145fd9e94840d91aa3ff" />
+  
   <!-- Optimized Search Title & Description -->
   <title>IDEAgent: Private PyCharm AI Coding Assistant</title>
   <meta name="description" content="IDEAgent is a self-hosted AI coding assistant plugin for PyCharm. Run fully local with Ollama or securely connect to cloud LLMs with optional egress secret redaction. Zero telemetry tracking." />
   <meta name="keywords" content="pycharm ai plugin, pycharm ai assistant, local ai coding agent, self hosted rag, jetbrains ai plugin, ollama pycharm, secure code generation" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://ideagent.eu/" />
-  
   <meta name="google-site-verification" content="HdgNHexOAS8KQkkAbWiN1hdFdomwTaTOIyblNnSfADI" />
 
   <!-- Social Graph Meta Tags (Open Graph & X) -->
@@ -36,20 +36,20 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://plugins.jetbrains.com" crossorigin />
 
-  <!-- Assets & Stylesheets -->
-  <link rel="icon" type="image/x-icon" href="favicon.ico" />
-  <link rel="icon" type="image/webp" sizes="32x32" href="assets/ideagent_logo.webp?v=20261206" />
-  <link rel="apple-touch-icon" sizes="32x32" href="assets/ideagent_logo.png?v=20261206" />
-  <link rel="preload" as="style" href="styles.css?v=20261206" />
-  <link rel="stylesheet" href="styles.css?v=20261206" />
+  <!-- Assets & Stylesheets (Root-relative paths) -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="icon" type="image/webp" sizes="32x32" href="/assets/ideagent_logo.webp?v=20261206" />
+  <link rel="apple-touch-icon" sizes="32x32" href="/assets/ideagent_logo.png?v=20261206" />
+  <link rel="preload" as="style" href="/styles.css?v=20261206" />
+  <link rel="stylesheet" href="/styles.css?v=20261206" />
 
-  <!-- Preload critical hero LCP image on desktop only (spares mobile bandwidth) -->
-  <link rel="preload" as="image" href="assets/chat.webp" type="image/webp" media="(min-width: 769px)" fetchpriority="high" />
+  <!-- Preload critical hero LCP image on desktop only -->
+  <link rel="preload" as="image" href="/assets/chat.webp" type="image/webp" media="(min-width: 769px)" fetchpriority="high" />
 
   <!-- Web Fonts -->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=optional" />
 
-  <!-- Google Rich Snippet Search Optimization (JSON-LD Schema) -->
+  <!-- JSON-LD Schema -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -74,7 +74,6 @@
           ]
         }
       },
-
       {
         "@type": "SoftwareApplication",
         "@id": "https://ideagent.eu/#software",
@@ -116,7 +115,8 @@
     ]
   }
   </script>
-  <link rel="describedby" href="llms.txt" />
+  <link rel="describedby" href="/llms.txt" />
+
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18501328668"></script>
   <script>
@@ -127,7 +127,7 @@
   </script>
   <script src="https://analytics.ahrefs.com/analytics.js" data-key="n9/t3M2NLkWn9/j00YmkrA" async></script>
 </head>
-<body>
+
 
   <!-- Nav -->
   <header class="nav">
