@@ -1,130 +1,62 @@
 {
-  "generated_at": "2026-12-13T15:23:50Z",
+  "generated_at": "2026-12-15T20:32:02Z",
   "images": [
     {
       "slug": "gateway",
       "name": "Gateway",
       "ref": "ideagent/gateway:latest",
       "tag": "latest",
-      "digest": "sha256:2f12ef9473a8ce5392d195bf52e49a435a61c6e0af32e3ed6a6cd5965a0d4b55",
-      "created": "2026-12-02T19:10:55.80359194Z",
-      "packages": 246,
+      "digest": "sha256:5f9bf5ec5bd5f28f90764bc22b4f325a8b51ed08b24e286e3353f004a353460b",
+      "created": "2026-12-15T09:17:28.305489571Z",
+      "packages": 250,
       "counts": {
         "critical": 0,
-        "high": 1,
+        "high": 0,
         "medium": 0,
         "low": 0,
-        "unspecified": 3
+        "unspecified": 0
       },
-      "fixable": 4,
+      "fixable": 0,
       "report": "assets/scout/gateway.sarif.json",
-      "cves": [
-        {
-          "id": "CVE-2026-119586",
-          "severity": "high",
-          "score": 8.5,
-          "packages": [
-            "sqlite@3.54.1-r1"
-          ],
-          "affected": "<3.55.0-r0",
-          "fixed": "3.55.0-r0",
-          "url": "https://scout.docker.com/v/CVE-2026-119586?s=chainguard&n=sqlite&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C3.55.0-r0"
-        },
-        {
-          "id": "CVE-2026-111182",
-          "severity": "unspecified",
-          "score": 3.1,
-          "packages": [
-            "orjson@3.13.0"
-          ],
-          "affected": ">=2.0.10,<=3.13.0",
-          "fixed": "not fixed",
-          "url": "https://scout.docker.com/v/CVE-2026-111182?s=pypa&n=orjson&t=pypi&vr=%3E%3D2.0.10%2C%3C%3D3.13.0"
-        },
-        {
-          "id": "CVE-2026-111189",
-          "severity": "unspecified",
-          "score": 3.1,
-          "packages": [
-            "orjson@3.13.0"
-          ],
-          "affected": ">=3.5.0,<=3.13.0",
-          "fixed": "not fixed",
-          "url": "https://scout.docker.com/v/CVE-2026-111189?s=pypa&n=orjson&t=pypi&vr=%3E%3D3.5.0%2C%3C%3D3.13.0"
-        },
-        {
-          "id": "CVE-2026-120506",
-          "severity": "unspecified",
-          "score": 3.1,
-          "packages": [
-            "orjson@3.13.0"
-          ],
-          "affected": ">=3.10.6,<=3.13.0",
-          "fixed": "not fixed",
-          "url": "https://scout.docker.com/v/CVE-2026-120506?s=pypa&n=orjson&t=pypi&vr=%3E%3D3.10.6%2C%3C%3D3.13.0"
-        }
-      ]
+      "cves": []
     },
     {
       "slug": "mcp-server",
       "name": "MCP Server",
       "ref": "ideagent/mcp-server:latest",
       "tag": "latest",
-      "digest": "sha256:091783c1d17172b43128aa3521e785cd11d1dcac8f95a26245b96b048620c7a8",
-      "created": "2026-12-02T19:23:18.13470814Z",
-      "packages": 342,
+      "digest": "sha256:d69a147bd55764abf832db852546885b17f9ee922bd3e830bb57cd04c4abfea4",
+      "created": "2026-12-15T09:14:02.840210928Z",
+      "packages": 337,
       "counts": {
         "critical": 0,
-        "high": 1,
+        "high": 0,
         "medium": 0,
         "low": 0,
         "unspecified": 0
       },
-      "fixable": 1,
+      "fixable": 0,
       "report": "assets/scout/mcp-server.sarif.json",
-      "cves": [
-        {
-          "id": "CVE-2026-119586",
-          "severity": "high",
-          "score": 8.5,
-          "packages": [
-            "sqlite@3.54.1-r1"
-          ],
-          "affected": "<3.55.0-r0",
-          "fixed": "3.55.0-r0",
-          "url": "https://scout.docker.com/v/CVE-2026-119586?s=chainguard&n=sqlite&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C3.55.0-r0"
-        }
-      ]
+      "cves": []
     },
     {
       "slug": "rag-server",
       "name": "RAG Server (CPU)",
       "ref": "ideagent/rag-server:latest",
       "tag": "latest",
-      "digest": "sha256:b7b3ba3cb5c96156b0c703a063c1d4861fd92b0de92b6cf6908fd8e22dced4f2",
-      "created": "2026-12-02T19:21:38.169646389Z",
-      "packages": 243,
+      "digest": "sha256:25c9467e57c5d5ffaab4771ee80be57e713729e23c2c7a67dc715bf4f128d9af",
+      "created": "2026-12-15T09:17:34.072518489Z",
+      "packages": 247,
       "counts": {
         "critical": 0,
-        "high": 1,
+        "high": 0,
         "medium": 5,
         "low": 25,
         "unspecified": 0
       },
-      "fixable": 31,
+      "fixable": 30,
       "report": "assets/scout/rag-server.sarif.json",
       "cves": [
-        {
-          "id": "CVE-2026-119586",
-          "severity": "high",
-          "score": 8.5,
-          "packages": [
-            "sqlite@3.54.1-r1"
-          ],
-          "affected": "<3.55.0-r0",
-          "fixed": "3.55.0-r0",
-          "url": "https://scout.docker.com/v/CVE-2026-119586?s=chainguard&n=sqlite&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C3.55.0-r0"
-        },
         {
           "id": "CVE-2026-144334",
           "severity": "medium",
@@ -462,30 +394,19 @@
       "name": "RAG Server (NVIDIA)",
       "ref": "ideagent/rag-server:latest-nvidia",
       "tag": "latest-nvidia",
-      "digest": "sha256:3aa8281030c535113e4b69b7d9cb85600890d6fd5da3ba15cc1aa84e447e8d56",
-      "created": "2026-12-02T19:23:12.542172356Z",
-      "packages": 262,
+      "digest": "sha256:e5a9f0cbf97392638097808c714fb5074231ce86c2ab044160bec949d390ce4e",
+      "created": "2026-12-15T09:19:18.677241469Z",
+      "packages": 266,
       "counts": {
         "critical": 0,
-        "high": 1,
+        "high": 0,
         "medium": 5,
         "low": 25,
         "unspecified": 0
       },
-      "fixable": 31,
+      "fixable": 30,
       "report": "assets/scout/rag-server-nvidia.sarif.json",
       "cves": [
-        {
-          "id": "CVE-2026-119586",
-          "severity": "high",
-          "score": 8.5,
-          "packages": [
-            "sqlite@3.54.1-r1"
-          ],
-          "affected": "<3.55.0-r0",
-          "fixed": "3.55.0-r0",
-          "url": "https://scout.docker.com/v/CVE-2026-119586?s=chainguard&n=sqlite&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C3.55.0-r0"
-        },
         {
           "id": "CVE-2026-144334",
           "severity": "medium",
@@ -823,30 +744,19 @@
       "name": "RAG Server (AMD)",
       "ref": "ideagent/rag-server:latest-amd",
       "tag": "latest-amd",
-      "digest": "sha256:b2b49af63e9ca205ebb1f2b645189e25cc386c3c8ca01d8c3ff678d5754ab474",
-      "created": "2026-12-02T19:26:47.290794489Z",
-      "packages": 244,
+      "digest": "sha256:c1a2a773986348fd252820b3a3aa96882cf4923b526396285f4548fa3770e607",
+      "created": "2026-12-15T09:22:37.29827256Z",
+      "packages": 248,
       "counts": {
         "critical": 0,
-        "high": 1,
+        "high": 0,
         "medium": 5,
         "low": 25,
         "unspecified": 0
       },
-      "fixable": 31,
+      "fixable": 30,
       "report": "assets/scout/rag-server-amd.sarif.json",
       "cves": [
-        {
-          "id": "CVE-2026-119586",
-          "severity": "high",
-          "score": 8.5,
-          "packages": [
-            "sqlite@3.54.1-r1"
-          ],
-          "affected": "<3.55.0-r0",
-          "fixed": "3.55.0-r0",
-          "url": "https://scout.docker.com/v/CVE-2026-119586?s=chainguard&n=sqlite&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C3.55.0-r0"
-        },
         {
           "id": "CVE-2026-144334",
           "severity": "medium",
