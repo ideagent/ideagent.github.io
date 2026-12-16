@@ -804,7 +804,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144394                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :2.2                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:N/I:L/A:N  \nEPSS Score       :0.002200                                      \nEPSS Percentile  :0.130140                                      \n"
+            "text": "Vulnerability    :CVE-2026-144394                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :2.2                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:N/I:L/A:N  \nEPSS Score       :0.002200                                      \nEPSS Percentile  :0.130150                                      \n"
           },
           "locations": [
             {
@@ -833,7 +833,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144339                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :2.5                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L  \nEPSS Score       :0.002610                                      \nEPSS Percentile  :0.188130                                      \n"
+            "text": "Vulnerability    :CVE-2026-144339                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :2.5                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L  \nEPSS Score       :0.002610                                      \nEPSS Percentile  :0.188010                                      \n"
           },
           "locations": [
             {
@@ -862,7 +862,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144342                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :2.5                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L  \nEPSS Score       :0.002610                                      \nEPSS Percentile  :0.188140                                      \n"
+            "text": "Vulnerability    :CVE-2026-144342                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :2.5                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L  \nEPSS Score       :0.002610                                      \nEPSS Percentile  :0.188010                                      \n"
           },
           "locations": [
             {
@@ -891,7 +891,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144384                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :2.5                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N  \nEPSS Score       :0.002050                                      \nEPSS Percentile  :0.108340                                      \n"
+            "text": "Vulnerability    :CVE-2026-144384                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :2.5                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N  \nEPSS Score       :0.002050                                      \nEPSS Percentile  :0.108390                                      \n"
           },
           "locations": [
             {
@@ -920,7 +920,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144386                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :2.5                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N  \nEPSS Score       :0.001620                                      \nEPSS Percentile  :0.054530                                      \n"
+            "text": "Vulnerability    :CVE-2026-144386                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :2.5                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N  \nEPSS Score       :0.001620                                      \nEPSS Percentile  :0.054250                                      \n"
           },
           "locations": [
             {
@@ -949,7 +949,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144388                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :2.5                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N  \nEPSS Score       :0.002150                                      \nEPSS Percentile  :0.123490                                      \n"
+            "text": "Vulnerability    :CVE-2026-144388                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :2.5                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N  \nEPSS Score       :0.002150                                      \nEPSS Percentile  :0.123530                                      \n"
           },
           "locations": [
             {
@@ -978,7 +978,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144389                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :2.5                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L  \nEPSS Score       :0.002090                                      \nEPSS Percentile  :0.114530                                      \n"
+            "text": "Vulnerability    :CVE-2026-144389                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :2.5                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L  \nEPSS Score       :0.002090                                      \nEPSS Percentile  :0.114660                                      \n"
           },
           "locations": [
             {
@@ -1007,7 +1007,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144393                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :2.5                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N  \nEPSS Score       :0.001770                                      \nEPSS Percentile  :0.074190                                      \n"
+            "text": "Vulnerability    :CVE-2026-144393                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :2.5                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N  \nEPSS Score       :0.001770                                      \nEPSS Percentile  :0.073990                                      \n"
           },
           "locations": [
             {
@@ -1036,7 +1036,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144403                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :2.5                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N  \nEPSS Score       :0.001770                                      \nEPSS Percentile  :0.074190                                      \n"
+            "text": "Vulnerability    :CVE-2026-144403                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :2.5                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N  \nEPSS Score       :0.001770                                      \nEPSS Percentile  :0.073990                                      \n"
           },
           "locations": [
             {
@@ -1065,7 +1065,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144405                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :>=3.13.2,<=4.2.11                             \nFixed version    :4.2.12                                        \nCVSS Score       :2.5                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N  \nEPSS Score       :0.001660                                      \nEPSS Percentile  :0.059670                                      \n"
+            "text": "Vulnerability    :CVE-2026-144405                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :>=3.13.2,<=4.2.11                             \nFixed version    :4.2.12                                        \nCVSS Score       :2.5                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N  \nEPSS Score       :0.001660                                      \nEPSS Percentile  :0.059440                                      \n"
           },
           "locations": [
             {
@@ -1094,7 +1094,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144333                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.3                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L  \nEPSS Score       :0.002770                                      \nEPSS Percentile  :0.212800                                      \n"
+            "text": "Vulnerability    :CVE-2026-144333                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.3                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L  \nEPSS Score       :0.002770                                      \nEPSS Percentile  :0.212570                                      \n"
           },
           "locations": [
             {
@@ -1123,7 +1123,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144336                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.3                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L  \nEPSS Score       :0.002190                                      \nEPSS Percentile  :0.129140                                      \n"
+            "text": "Vulnerability    :CVE-2026-144336                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.3                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L  \nEPSS Score       :0.002190                                      \nEPSS Percentile  :0.129150                                      \n"
           },
           "locations": [
             {
@@ -1152,7 +1152,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144338                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.3                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L  \nEPSS Score       :0.002770                                      \nEPSS Percentile  :0.212800                                      \n"
+            "text": "Vulnerability    :CVE-2026-144338                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.3                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L  \nEPSS Score       :0.002770                                      \nEPSS Percentile  :0.212570                                      \n"
           },
           "locations": [
             {
@@ -1181,7 +1181,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144353                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.3                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:N/I:L/A:L  \nEPSS Score       :0.002450                                      \nEPSS Percentile  :0.166170                                      \n"
+            "text": "Vulnerability    :CVE-2026-144353                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.3                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:N/I:L/A:L  \nEPSS Score       :0.002450                                      \nEPSS Percentile  :0.166060                                      \n"
           },
           "locations": [
             {
@@ -1210,7 +1210,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144387                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.3                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L  \nEPSS Score       :0.002770                                      \nEPSS Percentile  :0.212800                                      \n"
+            "text": "Vulnerability    :CVE-2026-144387                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.3                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L  \nEPSS Score       :0.002770                                      \nEPSS Percentile  :0.212560                                      \n"
           },
           "locations": [
             {
@@ -1239,7 +1239,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144392                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.3                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L  \nEPSS Score       :0.001630                                      \nEPSS Percentile  :0.054980                                      \n"
+            "text": "Vulnerability    :CVE-2026-144392                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.3                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L  \nEPSS Score       :0.001630                                      \nEPSS Percentile  :0.054700                                      \n"
           },
           "locations": [
             {
@@ -1268,7 +1268,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144404                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.3                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L  \nEPSS Score       :0.003070                                      \nEPSS Percentile  :0.251590                                      \n"
+            "text": "Vulnerability    :CVE-2026-144404                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.3                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L  \nEPSS Score       :0.003070                                      \nEPSS Percentile  :0.251360                                      \n"
           },
           "locations": [
             {
@@ -1297,7 +1297,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144350                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :>=4.2.1,<=4.2.12                              \nFixed version    :4.3.0                                         \nCVSS Score       :3.6                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L  \nEPSS Score       :0.001490                                      \nEPSS Percentile  :0.041630                                      \n"
+            "text": "Vulnerability    :CVE-2026-144350                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :>=4.2.1,<=4.2.12                              \nFixed version    :4.3.0                                         \nCVSS Score       :3.6                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L  \nEPSS Score       :0.001490                                      \nEPSS Percentile  :0.041450                                      \n"
           },
           "locations": [
             {
@@ -1326,7 +1326,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144351                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :>=4.2.1,<=4.2.12                              \nFixed version    :4.3.0                                         \nCVSS Score       :3.6                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L  \nEPSS Score       :0.002040                                      \nEPSS Percentile  :0.107150                                      \n"
+            "text": "Vulnerability    :CVE-2026-144351                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :>=4.2.1,<=4.2.12                              \nFixed version    :4.3.0                                         \nCVSS Score       :3.6                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L  \nEPSS Score       :0.002040                                      \nEPSS Percentile  :0.107180                                      \n"
           },
           "locations": [
             {
@@ -1355,7 +1355,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144352                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.6                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L  \nEPSS Score       :0.002040                                      \nEPSS Percentile  :0.107140                                      \n"
+            "text": "Vulnerability    :CVE-2026-144352                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.6                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L  \nEPSS Score       :0.002040                                      \nEPSS Percentile  :0.107180                                      \n"
           },
           "locations": [
             {
@@ -1384,7 +1384,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144381                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.6                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L  \nEPSS Score       :0.002400                                      \nEPSS Percentile  :0.158690                                      \n"
+            "text": "Vulnerability    :CVE-2026-144381                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.6                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L  \nEPSS Score       :0.002400                                      \nEPSS Percentile  :0.158670                                      \n"
           },
           "locations": [
             {
@@ -1413,7 +1413,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144382                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.6                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L  \nEPSS Score       :0.001870                                      \nEPSS Percentile  :0.084890                                      \n"
+            "text": "Vulnerability    :CVE-2026-144382                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.6                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L  \nEPSS Score       :0.001870                                      \nEPSS Percentile  :0.084720                                      \n"
           },
           "locations": [
             {
@@ -1442,7 +1442,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144383                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.6                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L  \nEPSS Score       :0.002060                                      \nEPSS Percentile  :0.110620                                      \n"
+            "text": "Vulnerability    :CVE-2026-144383                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.6                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L  \nEPSS Score       :0.002060                                      \nEPSS Percentile  :0.110690                                      \n"
           },
           "locations": [
             {
@@ -1471,7 +1471,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144385                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.6                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L  \nEPSS Score       :0.002040                                      \nEPSS Percentile  :0.107140                                      \n"
+            "text": "Vulnerability    :CVE-2026-144385                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.6                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L  \nEPSS Score       :0.002040                                      \nEPSS Percentile  :0.107180                                      \n"
           },
           "locations": [
             {
@@ -1500,7 +1500,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144391                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.6                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L  \nEPSS Score       :0.002290                                      \nEPSS Percentile  :0.143560                                      \n"
+            "text": "Vulnerability    :CVE-2026-144391                               \nSeverity         :LOW                                           \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :3.6                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L  \nEPSS Score       :0.002290                                      \nEPSS Percentile  :0.143570                                      \n"
           },
           "locations": [
             {
@@ -1529,7 +1529,7 @@
           "kind": "fail",
           "level": "warning",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144349                               \nSeverity         :MEDIUM                                        \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :>=4.2.1,<=4.2.12                              \nFixed version    :4.3.0                                         \nCVSS Score       :4.4                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L  \nEPSS Score       :0.002770                                      \nEPSS Percentile  :0.212800                                      \n"
+            "text": "Vulnerability    :CVE-2026-144349                               \nSeverity         :MEDIUM                                        \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :>=4.2.1,<=4.2.12                              \nFixed version    :4.3.0                                         \nCVSS Score       :4.4                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L  \nEPSS Score       :0.002770                                      \nEPSS Percentile  :0.212570                                      \n"
           },
           "locations": [
             {
@@ -1587,7 +1587,7 @@
           "kind": "fail",
           "level": "warning",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144334                               \nSeverity         :MEDIUM                                        \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :4.7                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H  \nEPSS Score       :0.002120                                      \nEPSS Percentile  :0.119060                                      \n"
+            "text": "Vulnerability    :CVE-2026-144334                               \nSeverity         :MEDIUM                                        \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :4.7                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H  \nEPSS Score       :0.002120                                      \nEPSS Percentile  :0.119140                                      \n"
           },
           "locations": [
             {
@@ -1616,7 +1616,7 @@
           "kind": "fail",
           "level": "warning",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144335                               \nSeverity         :MEDIUM                                        \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :4.7                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H  \nEPSS Score       :0.002680                                      \nEPSS Percentile  :0.199320                                      \n"
+            "text": "Vulnerability    :CVE-2026-144335                               \nSeverity         :MEDIUM                                        \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :4.7                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H  \nEPSS Score       :0.002680                                      \nEPSS Percentile  :0.199140                                      \n"
           },
           "locations": [
             {
@@ -1645,7 +1645,7 @@
           "kind": "fail",
           "level": "warning",
           "message": {
-            "text": "Vulnerability    :CVE-2026-144340                               \nSeverity         :MEDIUM                                        \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :4.7                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H  \nEPSS Score       :0.002770                                      \nEPSS Percentile  :0.213060                                      \n"
+            "text": "Vulnerability    :CVE-2026-144340                               \nSeverity         :MEDIUM                                        \nPackage          :pkg:pypi/filelock@4.2.4                       \nAffected range   :<4.3.0                                        \nFixed version    :4.3.0                                         \nCVSS Score       :4.7                                           \nCVSS Vector      :CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H  \nEPSS Score       :0.002770                                      \nEPSS Percentile  :0.212860                                      \n"
           },
           "locations": [
             {
