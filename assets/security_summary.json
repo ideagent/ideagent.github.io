@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-16T13:14:36Z",
+  "generated_at": "2026-12-19T07:22:39Z",
   "images": [
     {
       "slug": "gateway",
       "name": "Gateway",
       "ref": "ideagent/gateway:latest",
       "tag": "latest",
-      "digest": "sha256:5f9bf5ec5bd5f28f90764bc22b4f325a8b51ed08b24e286e3353f004a353460b",
-      "created": "2026-12-15T09:17:28.305489571Z",
-      "packages": 250,
+      "digest": "sha256:b9b4d8bbb769a979e1a96ec685d8ec4e19a0ea449e31353235e6fc07508a54a7",
+      "created": "2026-12-16T17:04:51.026136611Z",
+      "packages": 258,
       "counts": {
         "critical": 0,
         "high": 0,
