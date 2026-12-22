@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:22:39Z",
+  "generated_at": "2026-12-22T08:24:10Z",
   "images": [
     {
       "slug": "gateway",
@@ -49,14 +49,25 @@
       "packages": 247,
       "counts": {
         "critical": 0,
-        "high": 0,
+        "high": 1,
         "medium": 5,
         "low": 25,
         "unspecified": 0
       },
-      "fixable": 30,
+      "fixable": 31,
       "report": "assets/scout/rag-server.sarif.json",
       "cves": [
+        {
+          "id": "CVE-2026-145808",
+          "severity": "high",
+          "score": 8.7,
+          "packages": [
+            "transformers@5.11.0"
+          ],
+          "affected": "<5.25.0",
+          "fixed": "5.25.0",
+          "url": "https://scout.docker.com/v/CVE-2026-145808?s=github&n=transformers&t=pypi&vr=%3C5.25.0"
+        },
         {
           "id": "CVE-2026-144334",
           "severity": "medium",
@@ -399,14 +410,25 @@
       "packages": 266,
       "counts": {
         "critical": 0,
-        "high": 0,
+        "high": 1,
         "medium": 5,
         "low": 25,
         "unspecified": 0
       },
-      "fixable": 30,
+      "fixable": 31,
       "report": "assets/scout/rag-server-nvidia.sarif.json",
       "cves": [
+        {
+          "id": "CVE-2026-145808",
+          "severity": "high",
+          "score": 8.7,
+          "packages": [
+            "transformers@5.11.0"
+          ],
+          "affected": "<5.25.0",
+          "fixed": "5.25.0",
+          "url": "https://scout.docker.com/v/CVE-2026-145808?s=github&n=transformers&t=pypi&vr=%3C5.25.0"
+        },
         {
           "id": "CVE-2026-144334",
           "severity": "medium",
@@ -749,14 +771,25 @@
       "packages": 248,
       "counts": {
         "critical": 0,
-        "high": 0,
+        "high": 1,
         "medium": 5,
         "low": 25,
         "unspecified": 0
       },
-      "fixable": 30,
+      "fixable": 31,
       "report": "assets/scout/rag-server-amd.sarif.json",
       "cves": [
+        {
+          "id": "CVE-2026-145808",
+          "severity": "high",
+          "score": 8.7,
+          "packages": [
+            "transformers@5.11.0"
+          ],
+          "affected": "<5.25.0",
+          "fixed": "5.25.0",
+          "url": "https://scout.docker.com/v/CVE-2026-145808?s=github&n=transformers&t=pypi&vr=%3C5.25.0"
+        },
         {
           "id": "CVE-2026-144334",
           "severity": "medium",
