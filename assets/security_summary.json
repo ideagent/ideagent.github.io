@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:24:10Z",
+  "generated_at": "2026-12-25T08:32:02Z",
   "images": [
     {
       "slug": "gateway",
@@ -11,14 +11,43 @@
       "packages": 258,
       "counts": {
         "critical": 0,
-        "high": 0,
+        "high": 1,
         "medium": 0,
-        "low": 0,
+        "low": 1,
         "unspecified": 0
       },
-      "fixable": 0,
+      "fixable": 2,
       "report": "assets/scout/gateway.sarif.json",
-      "cves": []
+      "cves": [
+        {
+          "id": "CVE-2026-146837",
+          "severity": "high",
+          "score": 7.0,
+          "packages": [
+            "glibc-2.44-locale-posix@2.44-r35",
+            "glibc-2.44@2.44-r35",
+            "ld-linux-2.44@2.44-r35",
+            "libcrypt1-2.44@2.44-r35"
+          ],
+          "affected": "<2.44-r38",
+          "fixed": "2.44-r38",
+          "url": "https://scout.docker.com/v/CVE-2026-146837?s=chainguard&n=glibc-2.44&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C2.44-r38"
+        },
+        {
+          "id": "CVE-2026-145112",
+          "severity": "low",
+          "score": 3.7,
+          "packages": [
+            "glibc-2.44-locale-posix@2.44-r35",
+            "glibc-2.44@2.44-r35",
+            "ld-linux-2.44@2.44-r35",
+            "libcrypt1-2.44@2.44-r35"
+          ],
+          "affected": "<2.44-r37",
+          "fixed": "2.44-r37",
+          "url": "https://scout.docker.com/v/CVE-2026-145112?s=chainguard&n=glibc-2.44&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C2.44-r37"
+        }
+      ]
     },
     {
       "slug": "mcp-server",
@@ -30,14 +59,43 @@
       "packages": 337,
       "counts": {
         "critical": 0,
-        "high": 0,
+        "high": 1,
         "medium": 0,
-        "low": 0,
+        "low": 1,
         "unspecified": 0
       },
-      "fixable": 0,
+      "fixable": 2,
       "report": "assets/scout/mcp-server.sarif.json",
-      "cves": []
+      "cves": [
+        {
+          "id": "CVE-2026-146837",
+          "severity": "high",
+          "score": 7.0,
+          "packages": [
+            "glibc-2.44-locale-posix@2.44-r35",
+            "glibc-2.44@2.44-r35",
+            "ld-linux-2.44@2.44-r35",
+            "libcrypt1-2.44@2.44-r35"
+          ],
+          "affected": "<2.44-r38",
+          "fixed": "2.44-r38",
+          "url": "https://scout.docker.com/v/CVE-2026-146837?s=chainguard&n=glibc-2.44&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C2.44-r38"
+        },
+        {
+          "id": "CVE-2026-145112",
+          "severity": "low",
+          "score": 3.7,
+          "packages": [
+            "glibc-2.44-locale-posix@2.44-r35",
+            "glibc-2.44@2.44-r35",
+            "ld-linux-2.44@2.44-r35",
+            "libcrypt1-2.44@2.44-r35"
+          ],
+          "affected": "<2.44-r37",
+          "fixed": "2.44-r37",
+          "url": "https://scout.docker.com/v/CVE-2026-145112?s=chainguard&n=glibc-2.44&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C2.44-r37"
+        }
+      ]
     },
     {
       "slug": "rag-server",
@@ -49,12 +107,12 @@
       "packages": 247,
       "counts": {
         "critical": 0,
-        "high": 1,
+        "high": 2,
         "medium": 5,
-        "low": 25,
+        "low": 26,
         "unspecified": 0
       },
-      "fixable": 31,
+      "fixable": 33,
       "report": "assets/scout/rag-server.sarif.json",
       "cves": [
         {
@@ -67,6 +125,20 @@
           "affected": "<5.25.0",
           "fixed": "5.25.0",
           "url": "https://scout.docker.com/v/CVE-2026-145808?s=github&n=transformers&t=pypi&vr=%3C5.25.0"
+        },
+        {
+          "id": "CVE-2026-146837",
+          "severity": "high",
+          "score": 7.0,
+          "packages": [
+            "glibc-2.44-locale-posix@2.44-r35",
+            "glibc-2.44@2.44-r35",
+            "ld-linux-2.44@2.44-r35",
+            "libcrypt1-2.44@2.44-r35"
+          ],
+          "affected": "<2.44-r38",
+          "fixed": "2.44-r38",
+          "url": "https://scout.docker.com/v/CVE-2026-146837?s=chainguard&n=ld-linux-2.44&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C2.44-r38"
         },
         {
           "id": "CVE-2026-144334",
@@ -122,6 +194,20 @@
           "affected": "<4.3.0",
           "fixed": "4.3.0",
           "url": "https://scout.docker.com/v/CVE-2026-144395?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-145112",
+          "severity": "low",
+          "score": 3.7,
+          "packages": [
+            "glibc-2.44-locale-posix@2.44-r35",
+            "glibc-2.44@2.44-r35",
+            "ld-linux-2.44@2.44-r35",
+            "libcrypt1-2.44@2.44-r35"
+          ],
+          "affected": "<2.44-r37",
+          "fixed": "2.44-r37",
+          "url": "https://scout.docker.com/v/CVE-2026-145112?s=chainguard&n=glibc-2.44&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C2.44-r37"
         },
         {
           "id": "CVE-2026-144350",
@@ -410,12 +496,12 @@
       "packages": 266,
       "counts": {
         "critical": 0,
-        "high": 1,
+        "high": 2,
         "medium": 5,
-        "low": 25,
+        "low": 26,
         "unspecified": 0
       },
-      "fixable": 31,
+      "fixable": 33,
       "report": "assets/scout/rag-server-nvidia.sarif.json",
       "cves": [
         {
@@ -428,6 +514,20 @@
           "affected": "<5.25.0",
           "fixed": "5.25.0",
           "url": "https://scout.docker.com/v/CVE-2026-145808?s=github&n=transformers&t=pypi&vr=%3C5.25.0"
+        },
+        {
+          "id": "CVE-2026-146837",
+          "severity": "high",
+          "score": 7.0,
+          "packages": [
+            "glibc-2.44-locale-posix@2.44-r35",
+            "glibc-2.44@2.44-r35",
+            "ld-linux-2.44@2.44-r35",
+            "libcrypt1-2.44@2.44-r35"
+          ],
+          "affected": "<2.44-r38",
+          "fixed": "2.44-r38",
+          "url": "https://scout.docker.com/v/CVE-2026-146837?s=chainguard&n=ld-linux-2.44&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C2.44-r38"
         },
         {
           "id": "CVE-2026-144334",
@@ -483,6 +583,20 @@
           "affected": "<4.3.0",
           "fixed": "4.3.0",
           "url": "https://scout.docker.com/v/CVE-2026-144395?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-145112",
+          "severity": "low",
+          "score": 3.7,
+          "packages": [
+            "glibc-2.44-locale-posix@2.44-r35",
+            "glibc-2.44@2.44-r35",
+            "ld-linux-2.44@2.44-r35",
+            "libcrypt1-2.44@2.44-r35"
+          ],
+          "affected": "<2.44-r37",
+          "fixed": "2.44-r37",
+          "url": "https://scout.docker.com/v/CVE-2026-145112?s=chainguard&n=glibc-2.44&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C2.44-r37"
         },
         {
           "id": "CVE-2026-144350",
@@ -771,12 +885,12 @@
       "packages": 248,
       "counts": {
         "critical": 0,
-        "high": 1,
+        "high": 2,
         "medium": 5,
-        "low": 25,
+        "low": 26,
         "unspecified": 0
       },
-      "fixable": 31,
+      "fixable": 33,
       "report": "assets/scout/rag-server-amd.sarif.json",
       "cves": [
         {
@@ -789,6 +903,20 @@
           "affected": "<5.25.0",
           "fixed": "5.25.0",
           "url": "https://scout.docker.com/v/CVE-2026-145808?s=github&n=transformers&t=pypi&vr=%3C5.25.0"
+        },
+        {
+          "id": "CVE-2026-146837",
+          "severity": "high",
+          "score": 7.0,
+          "packages": [
+            "glibc-2.44-locale-posix@2.44-r35",
+            "glibc-2.44@2.44-r35",
+            "ld-linux-2.44@2.44-r35",
+            "libcrypt1-2.44@2.44-r35"
+          ],
+          "affected": "<2.44-r38",
+          "fixed": "2.44-r38",
+          "url": "https://scout.docker.com/v/CVE-2026-146837?s=chainguard&n=libcrypt1-2.44&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C2.44-r38"
         },
         {
           "id": "CVE-2026-144334",
@@ -844,6 +972,20 @@
           "affected": "<4.3.0",
           "fixed": "4.3.0",
           "url": "https://scout.docker.com/v/CVE-2026-144395?s=github&n=filelock&t=pypi&vr=%3C4.3.0"
+        },
+        {
+          "id": "CVE-2026-145112",
+          "severity": "low",
+          "score": 3.7,
+          "packages": [
+            "glibc-2.44-locale-posix@2.44-r35",
+            "glibc-2.44@2.44-r35",
+            "ld-linux-2.44@2.44-r35",
+            "libcrypt1-2.44@2.44-r35"
+          ],
+          "affected": "<2.44-r37",
+          "fixed": "2.44-r37",
+          "url": "https://scout.docker.com/v/CVE-2026-145112?s=chainguard&n=libcrypt1-2.44&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C2.44-r37"
         },
         {
           "id": "CVE-2026-144350",
