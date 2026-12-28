@@ -78,64 +78,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-145112                                                        \nSeverity         :LOW                                                                    \nPackage          :pkg:apk/wolfi/ld-linux-2.44@2.44-r35?os_name=wolfi&os_version=rolling  \nAffected range   :<2.44-r37                                                              \nFixed version    :2.44-r37                                                               \nEPSS Score       :0.003880                                                               \nEPSS Percentile  :0.348740                                                               \n"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/usr/lib/apk/db/installed"
-                }
-              }
-            },
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/var/lib/db/sbom/ld-linux-2.44-2.44-r35.spdx.json"
-                }
-              }
-            },
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/etc/ld.so.conf"
-                }
-              }
-            },
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/etc/ld.so.conf.d/libc.conf"
-                }
-              }
-            },
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/usr/lib/ld-linux-x86-64.so.2"
-                }
-              }
-            },
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/var/lib/db/sbom/ld-linux-2.44-2.44-r35.spdx.json"
-                }
-              }
-            }
-          ]
-        },
-        {
-          "properties": {
-            "original_source_id": "CGA-gc9v-f487-7fp5",
-            "source": "chainguard"
-          },
-          "ruleId": "CVE-2026-145112",
-          "ruleIndex": 0,
-          "kind": "fail",
-          "level": "note",
-          "message": {
-            "text": "Vulnerability    :CVE-2026-145112                                                         \nSeverity         :LOW                                                                     \nPackage          :pkg:apk/wolfi/libcrypt1-2.44@2.44-r35?os_name=wolfi&os_version=rolling  \nAffected range   :<2.44-r37                                                               \nFixed version    :2.44-r37                                                                \nEPSS Score       :0.003880                                                                \nEPSS Percentile  :0.348740                                                                \n"
+            "text": "Vulnerability    :CVE-2026-145112                                                         \nSeverity         :LOW                                                                     \nPackage          :pkg:apk/wolfi/libcrypt1-2.44@2.44-r35?os_name=wolfi&os_version=rolling  \nAffected range   :<2.44-r37                                                               \nFixed version    :2.44-r37                                                                \nEPSS Score       :0.004160                                                                \nEPSS Percentile  :0.374360                                                                \n"
           },
           "locations": [
             {
@@ -171,7 +114,7 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-145112                                                                  \nSeverity         :LOW                                                                              \nPackage          :pkg:apk/wolfi/glibc-2.44-locale-posix@2.44-r35?os_name=wolfi&os_version=rolling  \nAffected range   :<2.44-r37                                                                        \nFixed version    :2.44-r37                                                                         \nEPSS Score       :0.003880                                                                         \nEPSS Percentile  :0.348740                                                                         \n"
+            "text": "Vulnerability    :CVE-2026-145112                                                                  \nSeverity         :LOW                                                                              \nPackage          :pkg:apk/wolfi/glibc-2.44-locale-posix@2.44-r35?os_name=wolfi&os_version=rolling  \nAffected range   :<2.44-r37                                                                        \nFixed version    :2.44-r37                                                                         \nEPSS Score       :0.004160                                                                         \nEPSS Percentile  :0.374360                                                                         \n"
           },
           "locations": [
             {
@@ -291,7 +234,64 @@
           "kind": "fail",
           "level": "note",
           "message": {
-            "text": "Vulnerability    :CVE-2026-145112                                                     \nSeverity         :LOW                                                                 \nPackage          :pkg:apk/wolfi/glibc-2.44@2.44-r35?os_name=wolfi&os_version=rolling  \nAffected range   :<2.44-r37                                                           \nFixed version    :2.44-r37                                                            \nEPSS Score       :0.003880                                                            \nEPSS Percentile  :0.348740                                                            \n"
+            "text": "Vulnerability    :CVE-2026-145112                                                        \nSeverity         :LOW                                                                    \nPackage          :pkg:apk/wolfi/ld-linux-2.44@2.44-r35?os_name=wolfi&os_version=rolling  \nAffected range   :<2.44-r37                                                              \nFixed version    :2.44-r37                                                               \nEPSS Score       :0.004160                                                               \nEPSS Percentile  :0.374360                                                               \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/var/lib/db/sbom/ld-linux-2.44-2.44-r35.spdx.json"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ld.so.conf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ld.so.conf.d/libc.conf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/ld-linux-x86-64.so.2"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/var/lib/db/sbom/ld-linux-2.44-2.44-r35.spdx.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
+            "original_source_id": "CGA-gc9v-f487-7fp5",
+            "source": "chainguard"
+          },
+          "ruleId": "CVE-2026-145112",
+          "ruleIndex": 0,
+          "kind": "fail",
+          "level": "note",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-145112                                                     \nSeverity         :LOW                                                                 \nPackage          :pkg:apk/wolfi/glibc-2.44@2.44-r35?os_name=wolfi&os_version=rolling  \nAffected range   :<2.44-r37                                                           \nFixed version    :2.44-r37                                                            \nEPSS Score       :0.004160                                                            \nEPSS Percentile  :0.374360                                                            \n"
           },
           "locations": [
             {
@@ -593,64 +593,7 @@
           "kind": "fail",
           "level": "error",
           "message": {
-            "text": "Vulnerability    :CVE-2026-146837                                                        \nSeverity         :HIGH                                                                   \nPackage          :pkg:apk/wolfi/ld-linux-2.44@2.44-r35?os_name=wolfi&os_version=rolling  \nAffected range   :<2.44-r38                                                              \nFixed version    :2.44-r38                                                               \nEPSS Score       :0.003570                                                               \nEPSS Percentile  :0.311430                                                               \n"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/usr/lib/apk/db/installed"
-                }
-              }
-            },
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/var/lib/db/sbom/ld-linux-2.44-2.44-r35.spdx.json"
-                }
-              }
-            },
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/etc/ld.so.conf"
-                }
-              }
-            },
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/etc/ld.so.conf.d/libc.conf"
-                }
-              }
-            },
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/usr/lib/ld-linux-x86-64.so.2"
-                }
-              }
-            },
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/var/lib/db/sbom/ld-linux-2.44-2.44-r35.spdx.json"
-                }
-              }
-            }
-          ]
-        },
-        {
-          "properties": {
-            "original_source_id": "CGA-pvqr-r23h-w4jc",
-            "source": "chainguard"
-          },
-          "ruleId": "CVE-2026-146837",
-          "ruleIndex": 1,
-          "kind": "fail",
-          "level": "error",
-          "message": {
-            "text": "Vulnerability    :CVE-2026-146837                                                         \nSeverity         :HIGH                                                                    \nPackage          :pkg:apk/wolfi/libcrypt1-2.44@2.44-r35?os_name=wolfi&os_version=rolling  \nAffected range   :<2.44-r38                                                               \nFixed version    :2.44-r38                                                                \nEPSS Score       :0.003570                                                                \nEPSS Percentile  :0.311430                                                                \n"
+            "text": "Vulnerability    :CVE-2026-146837                                                         \nSeverity         :HIGH                                                                    \nPackage          :pkg:apk/wolfi/libcrypt1-2.44@2.44-r35?os_name=wolfi&os_version=rolling  \nAffected range   :<2.44-r38                                                               \nFixed version    :2.44-r38                                                                \nEPSS Score       :0.003360                                                                \nEPSS Percentile  :0.281720                                                                \n"
           },
           "locations": [
             {
@@ -686,7 +629,7 @@
           "kind": "fail",
           "level": "error",
           "message": {
-            "text": "Vulnerability    :CVE-2026-146837                                                                  \nSeverity         :HIGH                                                                             \nPackage          :pkg:apk/wolfi/glibc-2.44-locale-posix@2.44-r35?os_name=wolfi&os_version=rolling  \nAffected range   :<2.44-r38                                                                        \nFixed version    :2.44-r38                                                                         \nEPSS Score       :0.003570                                                                         \nEPSS Percentile  :0.311430                                                                         \n"
+            "text": "Vulnerability    :CVE-2026-146837                                                                  \nSeverity         :HIGH                                                                             \nPackage          :pkg:apk/wolfi/glibc-2.44-locale-posix@2.44-r35?os_name=wolfi&os_version=rolling  \nAffected range   :<2.44-r38                                                                        \nFixed version    :2.44-r38                                                                         \nEPSS Score       :0.003360                                                                         \nEPSS Percentile  :0.281720                                                                         \n"
           },
           "locations": [
             {
@@ -806,7 +749,64 @@
           "kind": "fail",
           "level": "error",
           "message": {
-            "text": "Vulnerability    :CVE-2026-146837                                                     \nSeverity         :HIGH                                                                \nPackage          :pkg:apk/wolfi/glibc-2.44@2.44-r35?os_name=wolfi&os_version=rolling  \nAffected range   :<2.44-r38                                                           \nFixed version    :2.44-r38                                                            \nEPSS Score       :0.003570                                                            \nEPSS Percentile  :0.311430                                                            \n"
+            "text": "Vulnerability    :CVE-2026-146837                                                        \nSeverity         :HIGH                                                                   \nPackage          :pkg:apk/wolfi/ld-linux-2.44@2.44-r35?os_name=wolfi&os_version=rolling  \nAffected range   :<2.44-r38                                                              \nFixed version    :2.44-r38                                                               \nEPSS Score       :0.003360                                                               \nEPSS Percentile  :0.281720                                                               \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/var/lib/db/sbom/ld-linux-2.44-2.44-r35.spdx.json"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ld.so.conf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ld.so.conf.d/libc.conf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/ld-linux-x86-64.so.2"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/var/lib/db/sbom/ld-linux-2.44-2.44-r35.spdx.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
+            "original_source_id": "CGA-pvqr-r23h-w4jc",
+            "source": "chainguard"
+          },
+          "ruleId": "CVE-2026-146837",
+          "ruleIndex": 1,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-146837                                                     \nSeverity         :HIGH                                                                \nPackage          :pkg:apk/wolfi/glibc-2.44@2.44-r35?os_name=wolfi&os_version=rolling  \nAffected range   :<2.44-r38                                                           \nFixed version    :2.44-r38                                                            \nEPSS Score       :0.003360                                                            \nEPSS Percentile  :0.281720                                                            \n"
           },
           "locations": [
             {
