@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:59:38Z",
+  "generated_at": "2027-01-01T09:16:24Z",
   "images": [
     {
       "slug": "gateway",
@@ -31,7 +31,7 @@
           ],
           "affected": "<2.44-r38",
           "fixed": "2.44-r38",
-          "url": "https://scout.docker.com/v/CVE-2026-146837?s=chainguard&n=glibc-2.44&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C2.44-r38"
+          "url": "https://scout.docker.com/v/CVE-2026-146837?s=chainguard&n=ld-linux-2.44&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C2.44-r38"
         },
         {
           "id": "CVE-2026-145112",
@@ -45,7 +45,7 @@
           ],
           "affected": "<2.44-r37",
           "fixed": "2.44-r37",
-          "url": "https://scout.docker.com/v/CVE-2026-145112?s=chainguard&n=glibc-2.44&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C2.44-r37"
+          "url": "https://scout.docker.com/v/CVE-2026-145112?s=chainguard&n=ld-linux-2.44&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C2.44-r37"
         }
       ]
     },
@@ -79,7 +79,7 @@
           ],
           "affected": "<2.44-r38",
           "fixed": "2.44-r38",
-          "url": "https://scout.docker.com/v/CVE-2026-146837?s=chainguard&n=glibc-2.44&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C2.44-r38"
+          "url": "https://scout.docker.com/v/CVE-2026-146837?s=chainguard&n=ld-linux-2.44&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C2.44-r38"
         },
         {
           "id": "CVE-2026-145112",
@@ -93,7 +93,7 @@
           ],
           "affected": "<2.44-r37",
           "fixed": "2.44-r37",
-          "url": "https://scout.docker.com/v/CVE-2026-145112?s=chainguard&n=glibc-2.44&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C2.44-r37"
+          "url": "https://scout.docker.com/v/CVE-2026-145112?s=chainguard&n=ld-linux-2.44&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C2.44-r37"
         }
       ]
     },
@@ -138,7 +138,7 @@
           ],
           "affected": "<2.44-r38",
           "fixed": "2.44-r38",
-          "url": "https://scout.docker.com/v/CVE-2026-146837?s=chainguard&n=glibc-2.44-locale-posix&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C2.44-r38"
+          "url": "https://scout.docker.com/v/CVE-2026-146837?s=chainguard&n=ld-linux-2.44&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C2.44-r38"
         },
         {
           "id": "CVE-2026-144334",
@@ -985,7 +985,7 @@
           ],
           "affected": "<2.44-r37",
           "fixed": "2.44-r37",
-          "url": "https://scout.docker.com/v/CVE-2026-145112?s=chainguard&n=glibc-2.44&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C2.44-r37"
+          "url": "https://scout.docker.com/v/CVE-2026-145112?s=chainguard&n=ld-linux-2.44&ns=wolfi&t=apk&osn=wolfi&osv=rolling&vr=%3C2.44-r37"
         },
         {
           "id": "CVE-2026-144350",
